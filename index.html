@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Clone</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="app">
+    
+    <div class="sidebar">
+      <div class="sidebar-top">
+        <button class="icon-btn"><i class="fa fa-users"></i></button>
+        <button class="icon-btn"><i class="fa fa-circle"></i></button>
+        <button class="icon-btn"><i class="fa fa-square"></i></button>
+      </div>
+
+      <div class="sidebar-bottom">
+        <button class="icon-btn"><i class="fa fa-gear"></i></button>
+      </div>
+    </div>
+
+    <div class="chat-list">
+      
+      <div class="chat-list-header">
+        <h1>WhatsApp</h1>
+      </div>
+      <div class="search-bar">
+        <input type="text" placeholder="Pesquisar ou começar uma nova conversa">
+      </div>
+      <div class="tabs">
+        <button class="active">Tudo</button>
+        <button>Não lidas</button>
+        <button>Favoritas</button>
+        <button>Grupos</button>
+      </div>
+
+      <div class="conversation">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Lucas">
+        <div class="conv-texts">
+          <div class="conv-header">
+            <span class="name">Lucas Andrade</span>
+            <span class="time">13:45</span>
+          </div>
+          <p>Beleza, fechamos então 👍</p>
+        </div>
+      </div>
+
+      <div class="conversation">
+        <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Ana">
+        <div class="conv-texts">
+          <div class="conv-header">
+            <span class="name">Ana Paula</span>
+            <span class="time">13:20</span>
+          </div>
+          <p>Vou te mandar o arquivo daqui a pouco 📎</p>
+        </div>
+      </div>
+
+      <div class="conversation">
+        <img src="https://randomuser.me/api/portraits/men/76.jpg" alt="Pedro">
+        <div class="conv-texts">
+          <div class="conv-header">
+            <span class="name">Pedro Silva</span>
+            <span class="time">Ontem</span>
+          </div>
+          <p>Hahaha, boa! 😂</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="chat-area">
+      <div class="chat-header">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Lucas">
+        <div class="contact-info">
+          <span class="name">Lucas Andrade</span>
+          <span class="status">visto por último hoje às 13:45</span>
+        </div>
+        <div class="chat-actions">
+          <button class="icon-btn"><i class="fa fa-magnifying-glass"></i></button>
+          <button class="icon-btn"><i class="fa fa-ellipsis-vertical"></i></button>
+        </div>
+      </div>
+
+      <div class="chat-body">
+        <div class="message received">
+          <p>Olá! Podemos fechar o projeto hoje?</p>
+          <span class="message-time">13:40</span>
+        </div>
+
+        <div class="message sent">
+          <p>Beleza, fechamos então 👍</p>
+          <span class="message-time">13:45</span>
+        </div>
+      </div>
+
+      <div class="chat-footer">
+        <button class="icon-btn"><i class="fa fa-face-smile"></i></button>
+        <button class="icon-btn"><i class="fa fa-paperclip"></i></button>
+        <input type="text" placeholder="Digite uma mensagem">
+        <button class="icon-btn"><i class="fa fa-microphone"></i></button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
